@@ -1,0 +1,16 @@
+{
+  "name": "mastra-tripwire-channel-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "repro": "tsx repro.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.24.0",
+    "@ai-sdk/anthropic": "^1.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0"
+  }
+}
